@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-mode="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="An explainable machine learning research prototype for student academic performance prediction and early academic support.">
+  <title>Student Performance | ML Research Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Student Performance home">
+      <span class="brand-mark">SP</span><span>Student<span class="brand-light">Performance</span></span>
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#overview">Overview</a><a href="#dashboard">Analytics</a><a href="#predict">Prediction</a><a href="#methodology">Methodology</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-control" aria-label="Theme selector">
+        <button data-mode="light" title="Light theme" aria-label="Light theme">☼</button>
+        <button data-mode="dark" title="Dark theme" aria-label="Dark theme">☾</button>
+        <button data-mode="system" title="System theme" aria-label="System theme">◐</button>
+      </div>
+      <a class="github-link" href="https://github.com/theriazul/student-performance-ml" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span> EXPLAINABLE MACHINE LEARNING RESEARCH</div>
+        <h1>Turning academic data into <span class="gradient-text">early support.</span></h1>
+        <p class="hero-lead">A research prototype exploring how machine learning can help identify patterns associated with academic performance — with transparency, context, and human review at the center.</p>
+        <div class="hero-actions"><a class="button primary" href="#predict">Explore prediction <span>↗</span></a><a class="button secondary" href="#methodology">Explore research</a></div>
+        <div class="hero-footnote"><span class="tiny-check">✓</span> Research prototype · Not for high-stakes decisions</div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glass">
+          <div class="glass-top"><span class="window-dots"><i></i><i></i><i></i></span><span>MODEL INSIGHT / 01</span><span class="live-tag">RESEARCH</span></div>
+          <div class="visual-heading">Academic pattern analysis</div>
+          <div class="visual-sub">Illustrative research metrics</div>
+          <div class="mini-metrics"><div><small>Records</small><strong data-count="649">649</strong></div><div><small>Input features</small><strong data-count="30">30</strong></div></div>
+          <div class="spark-bars" aria-label="Decorative analytics bars"><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:72%"></i><i style="--h:60%"></i><i style="--h:88%"></i><i style="--h:68%"></i><i style="--h:96%"></i><i style="--h:75%"></i><i style="--h:100%"></i></div>
+          <div class="glass-bottom"><span>Exploratory analysis</span><span class="status-pill">● Model study</span></div>
+        </div>
+        <div class="floating-chip chip-top">30 <small>features</small></div><div class="floating-chip chip-bottom">8 <small>models compared</small></div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap reveal"><span>RESEARCH SNAPSHOT</span><b>649 student records</b><b>30 input features</b><b>8 models compared</b><b>5-fold stratified CV</b></section>
+
+    <section class="content-section section-wrap" id="overview">
+      <div class="section-heading reveal"><div class="eyebrow">01 / PROJECT OVERVIEW</div><h2>Supportive insight, <span class="gradient-text">not a label.</span></h2><p>The project studies whether academic and contextual patterns can help prompt timely, supportive conversations between students and educators.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="feature-icon">⌁</div><h3>Explainable approach</h3><p>Model comparison and permutation feature importance help inspect which input patterns influence predictions.</p></article>
+        <article class="feature-card reveal"><div class="feature-icon">◎</div><h3>Early review concept</h3><p>A prediction can be a starting point for a supportive review — never a substitute for a teacher's judgment.</p></article>
+        <article class="feature-card reveal"><div class="feature-icon">◇</div><h3>Transparent limits</h3><p>Dataset scope, test performance, uncertainty, and limitations are shown rather than hidden.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="dashboard">
+      <div class="section-heading reveal"><div class="eyebrow">02 / MODEL ANALYTICS</div><h2>What the experiments <span class="gradient-text">reported.</span></h2><p>Values below are the verified project outputs. Accuracy is overall; precision, recall and F1 refer to the Below-pass class.</p></div>
+      <div class="metric-grid">
+        <article class="metric-card reveal"><span>Test accuracy</span><strong>72.31%</strong><small>Final SVM · held-out test set</small></article>
+        <article class="metric-card reveal"><span>Below-pass precision</span><strong>23.33%</strong><small>Final SVM · held-out test set</small></article>
+        <article class="metric-card reveal"><span>Below-pass recall</span><strong>35.00%</strong><small>Final SVM · held-out test set</small></article>
+        <article class="metric-card reveal"><span>Below-pass F1</span><strong>0.28</strong><small>Final SVM · held-out test set</small></article>
+      </div>
+      <div class="panel reveal">
+        <div class="panel-heading"><div><span class="eyebrow">CROSS-VALIDATION</span><h3>Eight-model comparison</h3></div><span class="subtle-label">5-fold StratifiedKFold</span></div>
+        <div class="table-scroll"><table><thead><tr><th>Model</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>ROC-AUC</th></tr></thead><tbody>
+          <tr><td>SVM</td><td>0.8401</td><td>0.4952</td><td>0.6250</td><td class="highlight-cell">0.5479</td><td>0.8667</td></tr>
+          <tr><td>Logistic Regression</td><td>0.8054</td><td>0.4302</td><td>0.7375</td><td>0.5397</td><td>0.8498</td></tr>
+          <tr><td>Gradient Boosting</td><td>0.8709</td><td>0.6077</td><td>0.4500</td><td>0.5094</td><td>0.8813</td></tr>
+          <tr><td>Neural Network (MLP)</td><td>0.8670</td><td>0.6101</td><td>0.4500</td><td>0.4879</td><td>0.8580</td></tr>
+          <tr><td>Decision Tree</td><td>0.8149</td><td>0.3938</td><td>0.3625</td><td>0.3715</td><td>0.6300</td></tr>
+          <tr><td>KNN</td><td>0.8497</td><td>0.5533</td><td>0.1750</td><td>0.2651</td><td>0.7855</td></tr>
+          <tr><td>Extra Trees</td><td>0.8517</td><td>0.6226</td><td>0.1750</td><td>0.2590</td><td>0.8864</td></tr>
+          <tr><td>Random Forest</td><td>0.8478</td><td>0.6933</td><td>0.1000</td><td>0.1654</td><td>0.8928</td></tr>
+        </tbody></table></div>
+      </div>
+      <div class="notice warning reveal"><strong>Interpret results carefully.</strong> The final SVM's held-out test F1 is 0.28, notably lower than its cross-validation F1. The test set contains only 20 Below-pass examples, so these estimates are limited and exploratory.</div>
+    </section>
+
+    <section class="content-section section-wrap" id="predict">
+      <div class="section-heading reveal"><div class="eyebrow">03 / INTERACTIVE RESEARCH DEMO</div><h2>Explore a <span class="gradient-text">sample prediction.</span></h2><p>Use fictional/example values only. No student name or ID is requested or stored by this website.</p></div>
+      <div class="prediction-layout">
+        <form id="predictionForm" class="panel prediction-form reveal">
+          <div class="panel-heading"><div><span class="eyebrow">MODEL INPUT</span><h3>Student context</h3></div><span class="subtle-label">30 features</span></div>
+          <div id="featureFields" class="field-grid"></div>
+          <button class="button primary submit-button" type="submit" id="predictButton">Run research prediction <span>↗</span></button>
+          <p class="form-note">The prediction request is sent to the separately hosted Python API. The website does not save the entered values.</p>
+        </form>
+        <aside class="panel result-panel reveal" aria-live="polite">
+          <div class="result-orb">✳</div><span class="eyebrow">MODEL RESPONSE</span><h3 id="resultTitle">Awaiting an example</h3><p id="resultText">Complete the form and connect the API to view an actual model output here.</p>
+          <div id="resultBadge" class="result-badge neutral">No prediction yet</div>
+          <div class="notice compact"><strong>Reminder</strong><br>Model output is not a judgment or diagnosis. Discuss learning needs with a qualified educator and consider the student's full context.</div>
+          <p class="api-state" id="apiState">API connection: not configured</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="methodology">
+      <div class="section-heading reveal"><div class="eyebrow">04 / METHODOLOGY</div><h2>From dataset to <span class="gradient-text">research output.</span></h2><p>A leakage-aware workflow was used to compare candidate models and inspect a final model on held-out data.</p></div>
+      <div class="steps-grid">
+        <article class="step-card reveal"><span>01</span><h3>Dataset</h3><p>UCI Student Performance, Portuguese subject: 649 records and 33 original columns.</p></article>
+        <article class="step-card reveal"><span>02</span><h3>Target</h3><p>Below-pass when G3 is below 10; Pass when G3 is 10 or above.</p></article>
+        <article class="step-card reveal"><span>03</span><h3>Leakage control</h3><p>G1, G2 and G3 are excluded from the 30 input features.</p></article>
+        <article class="step-card reveal"><span>04</span><h3>Evaluation</h3><p>Eight models compared with 5-fold stratified cross-validation, followed by held-out testing.</p></article>
+      </div>
+      <div class="panel importance-panel reveal">
+        <div class="panel-heading"><div><span class="eyebrow">INTERPRETABILITY</span><h3>Exploratory permutation importance</h3></div><span class="subtle-label">Held-out test set · Below-pass F1</span></div>
+        <div class="importance-list">
+          <div class="importance-row"><span>failures</span><div class="bar-track"><i style="--w:100%"></i></div><b>0.0912</b></div>
+          <div class="importance-row"><span>school</span><div class="bar-track"><i style="--w:56.5%"></i></div><b>0.0515</b></div>
+          <div class="importance-row"><span>fatherd</span><div class="bar-track"><i style="--w:39%"></i></div><b>0.0356</b></div>
+          <div class="importance-row"><span>internet</span><div class="bar-track"><i style="--w:15.1%"></i></div><b>0.0137</b></div>
+          <div class="importance-row"><span>address</span><div class="bar-track"><i style="--w:6.7%"></i></div><b>0.0061</b></div>
+          <div class="importance-row"><span>schoolsup</span><div class="bar-track"><i style="--w:3.9%"></i></div><b>0.0035</b></div>
+        </div>
+        <p class="form-note">Importance describes model dependence, not causation. Several features are contextual and must not be treated as reasons to label or disadvantage a student.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading reveal"><div class="eyebrow">05 / SCOPE & RESPONSIBILITY</div><h2>Clear about what this model <span class="gradient-text">cannot tell us.</span></h2></div>
+      <div class="limits-grid">
+        <article class="limit-card reveal"><h3>Population scope</h3><p>The dataset represents Portuguese secondary-school students. The model is not validated for Bangladeshi schools or other populations.</p></article>
+        <article class="limit-card reveal"><h3>Limited test performance</h3><p>The final test F1 for the Below-pass class is 0.28. Results should not be presented as a reliable standalone classifier.</p></article>
+        <article class="limit-card reveal"><h3>Human review required</h3><p>Never use this prototype for student ranking, discipline, admission, rejection, or other high-stakes decisions.</p></article>
+      </div>
+      <div class="source-card reveal"><div><span class="eyebrow">DATA SOURCE</span><h3>UCI Student Performance Dataset</h3><p>Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository.</p><a href="https://doi.org/10.24432/C5TG7T" target="_blank" rel="noreferrer">https://doi.org/10.24432/C5TG7T ↗</a></div><div class="source-mark">UCI<br>DATASET</div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">SP</span><span>Student<span class="brand-light">Performance</span></span></a><p>Academic research prototype · Built for transparent exploration and supportive review.</p><a href="https://github.com/theriazul/student-performance-website" target="_blank" rel="noreferrer">Website source ↗</a></footer>
+  <script src="js/config.js"></script><script src="js/app.js"></script>
+</body>
+</html>
